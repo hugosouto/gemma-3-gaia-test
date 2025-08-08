@@ -1,0 +1,26 @@
+# Python basics
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files (keep example tracked)
+.env
+.env.*
+!.env.example
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Test cache
+.pytest_cache/
+
+# Editors (optional, common)
+.vscode/
+.idea/
+
+# Windows OS files
+Thumbs.db
+Desktop.ini
